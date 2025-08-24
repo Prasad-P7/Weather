@@ -1,0 +1,17 @@
+body{
+    background-color: rgba(0, 0, 0, 0.421);
+}
+.weather-container{
+  background-color: skyblue;
+  max-width: 400px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  text-align: center;
+
+}
+
+.weather-info{
+  margin-top: 20px;
+}
